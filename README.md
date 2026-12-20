@@ -8,6 +8,15 @@
 ---
 
 ## 01. Project Overview
+<p align="center">
+  <img src="images/Aquasweep overview.jpg"
+       alt="AquaSweep water surface cleaning robot project overview"
+       width="750">
+</p>
+
+<p align="center">
+  <em>Figure 1: AquaSweep project overview.</em>
+</p>
 
 AquaSweep is a remote-controlled robotic platform designed to support the collection of floating waste from water surfaces.
 
