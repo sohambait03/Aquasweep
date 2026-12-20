@@ -9,7 +9,7 @@
 
 ## 01. Project Overview
 <p align="center">
-  <img src="images/Aquasweep overview.jpg"
+  <img src="images/Aquasweep Overview.jpeg"
        alt="AquaSweep water surface cleaning robot project overview"
        width="750">
 </p>
