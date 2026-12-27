@@ -63,7 +63,7 @@ GPS and camera functionality provide additional system capabilities.
 The following animation illustrates the overall architecture of AquaSweep, including its sensing, processing, power supply, propulsion, waste collection and monitoring subsystems.
 
 <p align="center">
-  <img src="images/AquaSweep_System_Architecture.gif"
+  <img src="images/AquaSweep Project Overview.png"
        alt="AquaSweep animated system architecture"
        width="850">
 </p>
