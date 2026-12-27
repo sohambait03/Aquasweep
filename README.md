@@ -67,6 +67,8 @@ The following animation illustrates the overall architecture of AquaSweep, inclu
        alt="AquaSweep animated system architecture"
        width="850">
 </p>
+
+
 ## 06. Operating Principle
 
 1. The operator connects to the robot's local Wi-Fi network.
