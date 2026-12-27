@@ -58,7 +58,15 @@ The ESP32 acts as the central controller of AquaSweep.
 The operator interacts with the robot through a locally hosted Wi-Fi web dashboard. Control commands are transmitted to the ESP32, which manages the connected motor driver and robotic movement.
 
 GPS and camera functionality provide additional system capabilities.
+## System Architecture
 
+The following animation illustrates the overall architecture of AquaSweep, including its sensing, processing, power supply, propulsion, waste collection and monitoring subsystems.
+
+<p align="center">
+  <img src="images/AquaSweep_System_Architecture.gif"
+       alt="AquaSweep animated system architecture"
+       width="850">
+</p>
 ## 06. Operating Principle
 
 1. The operator connects to the robot's local Wi-Fi network.
