@@ -59,13 +59,13 @@ The operator interacts with the robot through a locally hosted Wi-Fi web dashboa
 
 GPS and camera functionality provide additional system capabilities.
 
-## System Architecture
+## AquaSweep_Physical_Electrical_Wiring_Diagram
 
 The system architecture of AquaSweep illustrates the integration of its major subsystems, including power management, sensing, processing and control, propulsion, waste collection, and wireless monitoring.
 
 <p align="center">
   <img
-    src="images/AquaSweep_System_Architecture.gif"
+    src="images/AquaSweep_Physical_Electrical_Wiring_Diagram.gif"
     alt="Animated system architecture of AquaSweep"
     width="850"
   />
